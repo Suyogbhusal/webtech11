@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nepal Themed Project</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== GLOBAL ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(-45deg,#dc143c,#003893,#ffffff,#dc143c); /* Nepal flag colors */
+    background-size:400% 400%;
+    animation:gradientBG 15s ease infinite;
+    color:white;
+    overflow-x:hidden;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.05);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+    z-index:1000;
+}
+
+nav a{
+    margin:0 20px;
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.4s;
+}
+
+nav a:hover{
+    color:#dc143c;
+    text-shadow:0 0 10px #dc143c;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    animation:fadeIn 2s ease-in;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:700;
+    background: linear-gradient(to right,#003893,#dc143c);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:20px;
+    opacity:0.8;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* ===== SECTIONS ===== */
+section{
+    padding:120px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:35px;
+    color:#003893; /* Nepal flag blue */
+}
+
+/* ===== CARD DESIGN ===== */
+.card{
+    background: rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter: blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+    margin-bottom:30px;
+    transition:0.4s;
+    transform:translateY(40px);
+    opacity:0;
+}
+
+.card.show{
+    transform:translateY(0);
+    opacity:1;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(220,20,60,0.5);
+}
+
+/* ===== MEDIA ===== */
+img, video{
+    width:100%;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+audio{
+    width:100%;
+    margin-top:15px;
+}
+
+/* ===== BUTTON ===== */
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 30px;
+    border-radius:30px;
+    background:linear-gradient(45deg,#dc143c,#003893);
+    color:white;
+    text-decoration:none;
+    transition:0.4s;
+}
+
+.btn:hover{
+    box-shadow:0 0 20px #003893;
+    transform:scale(1.1);
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(0,0,0,0.6);
+    color:#dc143c;
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#text">Text</a>
+    <a href="#images">Images</a>
+    <a href="#audio">Audio</a>
+    <a href="#video">Video</a>
+    <a href="#graphics">Graphics</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Nepal Class Project</h1>
+    <p>Fully Animated Nepal Themed Website</p>
+    <a href="#text" class="btn">Explore Now</a>
+</div>
+
+<!-- TEXT -->
+<section id="text">
+<h2 class="section-title">Text Topics</h2>
+
+<div class="card">
+<h3>String Handling Functions in C</h3>
+<p>Defined in &lt;string.h&gt; library. Examples: strlen(), strcpy(), strcat(), strcmp(), strstr().</p>
+</div>
+
+<div class="card">
+<h3>Shortcut Keys in Windows</h3>
+<p>Ctrl+C (Copy), Ctrl+V (Paste), Alt+Tab (Switch), Win+E (Explorer).</p>
+</div>
+
+<div class="card">
+<h3>DOS Commands</h3>
+<p>dir, cd, mkdir, rmdir, del, copy — used for file and directory management.</p>
+</div>
+
+</section>
+
+<!-- IMAGES -->
+<section id="images">
+<h2 class="section-title">Images</h2>
+
+<div class="card">
+<h3>Online Image</h3>
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/C_Programming_Language.svg">
+</div>
+
+<div class="card">
+<h3>Local Image</h3>
+<img src="localimage.jpg" alt="Local Image">
+</div>
+</section>
+
+<!-- AUDIO -->
+<section id="audio">
+<h2 class="section-title">Audio</h2>
+
+<div class="card">
+<audio controls>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+</div>
+
+<div class="card">
+<audio controls>
+<source src="localaudio.mp3">
+</audio>
+</div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+<h2 class="section-title">Video</h2>
+
+<div class="card">
+<video controls>
+<source src="https://www.w3schools.com/html/mov_bbb.mp4">
+</video>
+</div>
+
+<div class="card">
+<video controls>
+<source src="localvideo.mp4">
+</video>
+</div>
+</section>
+
+<!-- GRAPHICS -->
+<section id="graphics">
+<h2 class="section-title">Animated Graphics</h2>
+
+<div class="card">
+<canvas id="canvas" width="500" height="250"></canvas>
+</div>
+</section>
+
+<footer>
+© 2026 Nepal Themed Project Website 🇳🇵
+</footer>
+
+<script>
+
+/* ===== SCROLL ANIMATION ===== */
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', ()=>{
+    const trigger = window.innerHeight * 0.85;
+    cards.forEach(card=>{
+        const top = card.getBoundingClientRect().top;
+        if(top < trigger){
+            card.classList.add('show');
+        }
+    });
+});
+
+/* ===== CANVAS ANIMATION ===== */
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+let x = 0;
+
+function animate(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+
+    // Nepal themed sun circle
+    ctx.fillStyle = "#dc143c";
+    ctx.beginPath();
+    ctx.arc(x,125,30,0,Math.PI*2);
+    ctx.fill();
+
+    x += 3;
+    if(x > canvas.width) x = 0;
+
+    requestAnimationFrame(animate);
+}
+
+animate();
+
+</script>
+
+</body>
+</html>
